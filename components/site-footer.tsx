@@ -3,15 +3,22 @@ import { XMark } from '@/components/x-mark'
 const columns = [
   {
     title: 'Apps',
-    links: ['Voidnote', 'Hexdeck', 'Pulse FM', 'Ghostshell'],
+    links: [
+      { label: 'New Releases', href: '#new-releases' },
+      { label: 'Coming Soon', href: '#coming-soon' },
+      { label: 'Join Beta Test', href: '#join-beta' },
+    ],
   },
   {
     title: 'Listen',
-    links: ['Spotify', 'Apple Music', 'Bandcamp', 'SoundCloud'],
+    links: [{ label: 'xFactor Music', href: '#xfactor-music' }],
   },
   {
     title: 'Studio',
-    links: ['Changelog', 'Press kit', 'Support', 'Contact'],
+    links: [
+      { label: 'The Studio', href: '#studio' },
+      { label: 'Contact', href: 'mailto:hello@planet-x.dev' },
+    ],
   },
 ]
 
@@ -46,12 +53,12 @@ export function SiteFooter() {
                 </h2>
                 <ul className="mt-4 flex flex-col gap-2.5 text-sm">
                   {col.links.map((link) => (
-                    <li key={link}>
+                    <li key={link.label}>
                       <a
-                        href="#"
+                        href={link.href}
                         className="text-foreground/80 transition-colors hover:text-primary"
                       >
-                        {link}
+                        {link.label}
                       </a>
                     </li>
                   ))}

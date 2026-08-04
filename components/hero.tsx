@@ -1,13 +1,6 @@
 import { ArrowDownRight, Play } from 'lucide-react'
 import { XField, XMark } from '@/components/x-mark'
 
-const stats = [
-  { value: '04', label: 'Apps shipped' },
-  { value: '180K', label: 'Downloads' },
-  { value: '03', label: 'Records out' },
-  { value: '∞', label: 'Late nights' },
-]
-
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden border-b border-border">
@@ -40,36 +33,23 @@ export function Hero() {
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
           <a
-            href="#released"
+            href="#new-releases"
             className="group inline-flex items-center justify-center gap-2 bg-primary px-6 py-4 font-mono text-xs font-bold tracking-[0.18em] text-primary-foreground uppercase transition-colors hover:bg-accent hover:text-accent-foreground"
           >
-            Download apps
+            See the apps
             <ArrowDownRight
               className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5"
               aria-hidden="true"
             />
           </a>
           <a
-            href="#music"
+            href="#xfactor-music"
             className="group inline-flex items-center justify-center gap-2 border border-accent px-6 py-4 font-mono text-xs font-bold tracking-[0.18em] text-accent uppercase transition-colors hover:bg-accent hover:text-accent-foreground"
           >
             <Play className="size-4" aria-hidden="true" />
             Stream the music
           </a>
         </div>
-
-        <dl className="mt-16 grid grid-cols-2 gap-px border border-border bg-border md:grid-cols-4">
-          {stats.map((stat) => (
-            <div key={stat.label} className="bg-background p-5">
-              <dt className="font-mono text-[0.65rem] tracking-[0.2em] text-muted-foreground uppercase">
-                {stat.label}
-              </dt>
-              <dd className="mt-2 text-3xl font-bold tracking-tight">
-                {stat.value}
-              </dd>
-            </div>
-          ))}
-        </dl>
       </div>
     </section>
   )

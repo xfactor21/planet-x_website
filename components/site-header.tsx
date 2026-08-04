@@ -5,10 +5,11 @@ import { Menu, X } from 'lucide-react'
 import { XMark } from '@/components/x-mark'
 
 const links = [
-  { label: 'Released', href: '#released' },
-  { label: 'Upcoming', href: '#upcoming' },
-  { label: 'Music', href: '#music' },
-  { label: 'Studio', href: '#studio' },
+  { label: 'New Releases', href: '#new-releases' },
+  { label: 'Coming Soon', href: '#coming-soon' },
+  { label: 'Join Beta Test', href: '#join-beta' },
+  { label: 'xFactor Music', href: '#xfactor-music' },
+  // Placeholder for a 5th nav item to be added later.
 ]
 
 export function SiteHeader() {
@@ -47,10 +48,10 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2">
           <a
-            href="#released"
+            href="#join-beta"
             className="hidden bg-primary px-4 py-2 font-mono text-xs font-bold tracking-[0.16em] text-primary-foreground uppercase transition-colors hover:bg-accent hover:text-accent-foreground md:inline-block"
           >
-            Get the apps
+            Join beta
           </a>
           <button
             type="button"
@@ -92,11 +93,11 @@ export function SiteHeader() {
             ))}
             <li className="pt-4">
               <a
-                href="#released"
+                href="#join-beta"
                 onClick={() => setOpen(false)}
                 className="block bg-primary px-4 py-3 text-center font-bold text-primary-foreground"
               >
-                Get the apps
+                Join beta
               </a>
             </li>
           </ul>
