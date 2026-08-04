@@ -36,7 +36,14 @@ export function ReleasedApps() {
                 </div>
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <h3 className="text-2xl font-bold tracking-tight uppercase">
+                    <h3 
+                      className={`text-2xl tracking-tight uppercase ${
+                        app.id === 'xmemiors' 
+                          ? 'font-normal' 
+                          : 'font-bold'
+                      }`}
+                      style={app.id === 'xmemiors' ? { fontFamily: '"Poppins", sans-serif' } : undefined}
+                    >
                       {app.name}
                     </h3>
                     <span className="font-mono text-[0.65rem] tracking-[0.14em] text-muted-foreground">

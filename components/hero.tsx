@@ -23,21 +23,19 @@ export function Hero() {
       <div className="relative mx-auto w-full max-w-7xl px-4 py-20 md:px-8 md:py-32">
         <div className="flex items-center gap-3 font-mono text-[0.7rem] tracking-[0.28em] text-accent uppercase">
           <XMark className="size-3" />
-          Independent dev studio / est. 2019
+          xFactor's xWorld/ est. 2019
         </div>
 
         <h1 className="mt-8 text-5xl leading-[0.92] font-bold tracking-tight text-balance uppercase sm:text-7xl md:text-8xl">
-          We build apps
+          I build apps
           <br />
-          that don&apos;t
+          I make Music
           <br />
-          <span className="text-primary">ask permission.</span>
+          <span className="text-primary">F**K permission.</span>
         </h1>
 
-        <p className="mt-8 max-w-xl leading-relaxed text-muted-foreground">
-          Planet-X Development ships small, sharp software — and loud records to
-          go with it. Everything below is downloadable, streamable, or coming for
-          you soon.
+        <p className="mt-10 max-w-xl leading-relaxed text-[#fff6fd]">
+          planet-X Development and xFactor present TOOLS and TUNES for you!
         </p>
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">

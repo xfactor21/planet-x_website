@@ -1,10 +1,11 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Space_Grotesk, JetBrains_Mono } from 'next/font/google'
+import { Space_Grotesk, JetBrains_Mono, Poppins } from 'next/font/google'
 import './globals.css'
 
 const _spaceGrotesk = Space_Grotesk({ subsets: ['latin'] })
 const _jetBrainsMono = JetBrains_Mono({ subsets: ['latin'] })
+const _poppins = Poppins({ weight: ['400', '700'], subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Planet-X Development — Apps, Sound, Signal',

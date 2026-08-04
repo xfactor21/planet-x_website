@@ -33,9 +33,9 @@ export type Release = {
 
 export const releasedApps: ReleasedApp[] = [
   {
-    id: 'voidnote',
-    name: 'Voidnote',
-    tagline: 'Notes that self-destruct',
+    id: 'studyhive',
+    name: 'StudyHive',
+    tagline: 'Learn together. Grow together',
     description:
       'An offline-first notebook with encrypted vaults, markdown speed-writing and timed burn-after-read entries.',
     version: '2.4.1',
@@ -49,9 +49,9 @@ export const releasedApps: ReleasedApp[] = [
     ],
   },
   {
-    id: 'hexdeck',
-    name: 'Hexdeck',
-    tagline: 'Modular control surface',
+    id: 'xmemiors',
+    name: 'xMemiors',
+    tagline: 'remember everything',
     description:
       'Turn any device into a programmable macro deck. Wire hotkeys, shell scripts and webhooks into one grid.',
     version: '1.9.0',
@@ -65,9 +65,9 @@ export const releasedApps: ReleasedApp[] = [
     ],
   },
   {
-    id: 'pulsefm',
-    name: 'Pulse FM',
-    tagline: 'Underground radio, no algorithm',
+    id: 'xos',
+    name: 'xOS',
+    tagline: 'A personal workspace for Makers',
     description:
       'A hand-curated stream player for late-night listening. Zero ads, zero tracking, community-run stations.',
     version: '3.1.7',
@@ -81,9 +81,9 @@ export const releasedApps: ReleasedApp[] = [
     ],
   },
   {
-    id: 'ghostshell',
-    name: 'Ghostshell',
-    tagline: 'Terminal for humans',
+    id: 'bdxm',
+    name: 'bdXm',
+    tagline: 'For couples or for eXploring',
     description:
       'A GPU-rendered terminal with session replay, split panes and a command palette that actually remembers you.',
     version: '0.8.3',
