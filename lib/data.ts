@@ -8,6 +8,8 @@ export type ReleasedApp = {
   icon: string
   tags: string[]
   downloads: { label: string; href: string }[]
+  /** When true, the card is blurred behind an 18+ age gate until the visitor confirms. */
+  mature?: boolean
 }
 
 export type UpcomingApp = {
@@ -45,6 +47,18 @@ export const releasedApps: ReleasedApp[] = [
     downloads: [
       { label: 'Launch App', href: 'https://studyhive-a-psi.vercel.app/' },
     ],
+  },
+  {
+    id: 'bdxm',
+    name: 'bdXm: eXplore Each Other',
+    tagline: 'BDSM for Couples, or Get Matched with Someone Nearby',
+    description:
+      'A private space to explore intimacy — deepen things with your partner, or get matched with like-minded people nearby.',
+    platforms: ['Designed for Mobile — Works Everywhere'],
+    icon: '/apps/bdxm.png',
+    tags: ['Relationship', 'Networking', 'Self-Improvement'],
+    downloads: [{ label: 'Launch App', href: 'https://bdxm-beta.vercel.app/' }],
+    mature: true,
   },
 ]
 
