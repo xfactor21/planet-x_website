@@ -3,7 +3,7 @@ export type ReleasedApp = {
   name: string
   tagline: string
   description: string
-  version: string
+  version?: string
   platforms: string[]
   icon: string
   tags: string[]
@@ -31,8 +31,22 @@ export type Release = {
   links: { label: string; href: string }[]
 }
 
-// No fabricated content — real entries get added here as apps and records ship.
-export const releasedApps: ReleasedApp[] = []
+// Real entries only — add new apps here as they ship.
+export const releasedApps: ReleasedApp[] = [
+  {
+    id: 'studyhive',
+    name: 'StudyHive',
+    tagline: 'Learn Together. Grow Together.',
+    description:
+      'A collaborative study space that brings people together to learn, share, and level up — built for the web, works everywhere.',
+    platforms: ['Designed for Mobile — Works Everywhere'],
+    icon: '/apps/studyhive.png',
+    tags: ['Social Networking', 'Productivity', 'Self-Improvement'],
+    downloads: [
+      { label: 'Launch App', href: 'https://studyhive-a-psi.vercel.app/' },
+    ],
+  },
+]
 
 export const upcomingApps: UpcomingApp[] = []
 
