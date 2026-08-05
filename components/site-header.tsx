@@ -51,3 +51,39 @@ export function SiteHeader() {
             href="/beta"
             className="hidden bg-primary px-4 py-2 font-mono text-xs font-bold tracking-[0.16em] text-primary-foreground uppercase transition-colors hover:bg-accent hover:text-accent-foreground md:inline-block"
           >
+            Join beta
+          </a>
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            className="flex size-9 items-center justify-center border border-border text-foreground md:hidden"
+          >
+            <span className="sr-only">
+              {open ? 'Close menu' : 'Open menu'}
+            </span>
+            {open ? (
+              <X className="size-4" aria-hidden="true" />
+            ) : (
+              <Menu className="size-4" aria-hidden="true" />
+            )}
+          </button>
+        </div>
+      </div>
+
+      {open ? (
+        <nav
+          id="mobile-nav"
+          aria-label="Mobile"
+          className="border-t border-border bg-background md:hidden"
+        >
+          <ul className="flex flex-col p-4 font-mono text-sm tracking-[0.16em] uppercase">
+            {links.map((link) => (
+              <li key={link.href}>
+                
+                  href={link.href}
+                  onClick={() => setOpen(false)}
+                  className="flex items-center gap-2 border-b border-border py-3 text-muted-foreground"
+                >
+                  <XMark className="size-2.5 text-primary" />
