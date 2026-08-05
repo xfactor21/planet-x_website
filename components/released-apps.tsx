@@ -17,11 +17,8 @@ export function ReleasedApps() {
         />
 
         {hasApps ? (
-          <div
-            className={`mt-12 grid gap-px border border-border bg-border ${
-              releasedApps.length > 1 ? 'md:grid-cols-2' : ''
-            }`}
-          >
+          <div className="mt-12 grid grid-cols-1 gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+
             {releasedApps.map((app) => (
               <article
                 key={app.id}
