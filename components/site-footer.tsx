@@ -1,20 +1,25 @@
 import { XMark } from '@/components/x-mark'
-
 const columns = [
   {
     title: 'Apps',
-    links: ['Voidnote', 'Hexdeck', 'Pulse FM', 'Ghostshell'],
+    links: [
+      { label: 'New Releases', href: '/new-releases' },
+      { label: 'Coming Soon', href: '/coming-soon' },
+      { label: 'Join Beta Test', href: '/beta' },
+    ],
   },
   {
     title: 'Listen',
-    links: ['Spotify', 'Apple Music', 'Bandcamp', 'SoundCloud'],
+    links: [{ label: 'xFactor Music', href: '/music' }],
   },
   {
     title: 'Studio',
-    links: ['Changelog', 'Press kit', 'Support', 'Contact'],
+    links: [
+      { label: 'The Studio', href: '/#studio' },
+      { label: 'Contact', href: 'mailto:hello@planet-x.dev' },
+    ],
   },
 ]
-
 export function SiteFooter() {
   return (
     <footer className="relative overflow-hidden">
@@ -37,7 +42,6 @@ export function SiteFooter() {
               hello@planet-x.dev
             </a>
           </div>
-
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
             {columns.map((col) => (
               <div key={col.title}>
@@ -46,12 +50,12 @@ export function SiteFooter() {
                 </h2>
                 <ul className="mt-4 flex flex-col gap-2.5 text-sm">
                   {col.links.map((link) => (
-                    <li key={link}>
+                    <li key={link.label}>
                       <a
-                        href="#"
+                        href={link.href}
                         className="text-foreground/80 transition-colors hover:text-primary"
                       >
-                        {link}
+                        {link.label}
                       </a>
                     </li>
                   ))}
@@ -60,7 +64,6 @@ export function SiteFooter() {
             ))}
           </div>
         </div>
-
         <div className="mt-16 flex flex-col gap-3 border-t border-border pt-6 font-mono text-[0.65rem] tracking-[0.18em] text-muted-foreground uppercase sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Planet-X Development</p>
           <p className="flex items-center gap-2">
@@ -69,7 +72,6 @@ export function SiteFooter() {
           </p>
         </div>
       </div>
-
       <div
         aria-hidden="true"
         className="pointer-events-none -mb-8 select-none text-center text-[8rem] leading-none font-bold text-stroke-primary opacity-25 md:-mb-16 md:text-[16rem]"
